@@ -6,9 +6,9 @@ class Chron < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/canac/homebrew-tap/releases/download/chron-0.6.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "9f79c720d09071cde96ed25608206c302a2a47111b65de0363c8337655590e9b"
-    sha256 cellar: :any,                 x86_64_linux: "10320e64d623cd72133d977f70ea6891a2963058ce5c2e03253f002d7187bc30"
+    root_url "https://github.com/canac/homebrew-tap/releases/download/chron-0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3870624268ec0b35fd6625880d8d5c3cfe1ec55dba4bda6818c98bbdbd33463d"
+    sha256 cellar: :any,                 x86_64_linux: "e9ced72fedc7d39777053be0f313c7a4939e039e719d714e9c570e35c8994bdb"
   end
 
   depends_on "rust" => :build
