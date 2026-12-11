@@ -6,9 +6,9 @@ class Mailbox < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/canac/homebrew-tap/releases/download/mailbox-0.8.8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "fa42cc7ac874f81c10eee6bae023dd52ddbbd0d5eee5e7d07813ada44c336328"
-    sha256 cellar: :any,                 x86_64_linux: "0df2d4ad298891d5b1cf54eef5f432a0d215383298a7ec0addd082db7fabcd22"
+    root_url "https://github.com/canac/homebrew-tap/releases/download/mailbox-0.9.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "b3949337eb4e9fca728a08d0d78261109ad7caa572679cc895b5382881ef615f"
+    sha256 cellar: :any,                 x86_64_linux: "6111b95807b3f81d0de938c5795fe3c280d69b54d22f0c68de2d533dc0095d2f"
   end
 
   depends_on "rust" => :build
