@@ -1,8 +1,8 @@
 class Mailbox < Formula
   desc "Message manager for local commands"
   homepage "https://github.com/canac/mailbox"
-  url "https://github.com/canac/mailbox/archive/refs/tags/v0.8.8.tar.gz"
-  sha256 "d860f00305273a8650865a9e064a8eda9c3a98e4e6d8b1fb5e937be58902346b"
+  url "https://github.com/canac/mailbox/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "6ca6ae501b1573f27ff68a76b1c0785e7209806461cfc38dd11671ce483d6718"
   license "MIT"
 
   bottle do
