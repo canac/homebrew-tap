@@ -1,8 +1,8 @@
 class Chron < Formula
   desc "Easily run scripts on a schedule"
   homepage "https://github.com/canac/chron"
-  url "https://github.com/canac/chron/archive/refs/tags/v0.6.3.tar.gz"
-  sha256 "d9208636c537bbdf834acff8f57db12fb9364698e54d335403829c01d7fb9989"
+  url "https://github.com/canac/chron/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "e17d3e2eaf3eed029776848632cf8cf02eade37671a8a0b2147e2a3a073c8fbf"
   license "MIT"
 
   bottle do
