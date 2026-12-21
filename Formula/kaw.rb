@@ -1,8 +1,8 @@
 class Kaw < Formula
   desc "Transform stdin like awk but with expressions written in JavaScript"
   homepage "https://github.com/canac/kaw"
-  url "https://github.com/canac/kaw/archive/refs/tags/v0.1.9.tar.gz"
-  sha256 "e4eaf683f7f89f9423f76cd12ea4c0719da43ceef59ec5d479af635e4b8cad66"
+  url "https://github.com/canac/kaw/archive/refs/tags/v0.1.10.tar.gz"
+  sha256 "3b223200b5459a2f57e1ee90cec16510819688cf2998a8718db3114c1ea6eaf4"
   license "MIT"
 
   bottle do
