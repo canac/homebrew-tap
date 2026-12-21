@@ -1,0 +1,28 @@
+name: pr-pull label
+
+on:
+  pull_request:
+    types:
+      - labeled
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash -xeuo pipefail {0}
+
+jobs:
+  dispatch:
+    if: github.event.label.name == 'pr-pull'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch brew pr-pull
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PULL_REQUEST: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f pull_request="$PULL_REQUEST" -f head_sha="$HEAD_SHA"
