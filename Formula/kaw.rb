@@ -6,9 +6,9 @@ class Kaw < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/canac/homebrew-tap/releases/download/kaw-0.1.9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "757d8d8b1f8add17634ea05f4d1f28344abd3ab89847b7b73f5b728246c9d2fa"
-    sha256 cellar: :any,                 x86_64_linux: "8c214b23910210d5fefea39174b1029c9bc1985f4eed37ab511509f69d0b2afe"
+    root_url "https://github.com/canac/homebrew-tap/releases/download/kaw-0.1.10"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "14f671ded82df6198c7f40d626a2cc86b48b4c6749ca3671a9d9ac22c0cf36d5"
+    sha256 cellar: :any,                 x86_64_linux: "f4227395cdd12e92bf5e56a95cf1bc888ee39a46c377ec1d889d6f23dd0ed100"
   end
 
   depends_on "rust" => :build
